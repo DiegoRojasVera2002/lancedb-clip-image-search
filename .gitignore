@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+node_modules/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+.next/
+*.pyc
+.DS_Store
+.vercel
+*.pem
+*.key
+credentials*.json
+service-account*.json
+lancedb/
